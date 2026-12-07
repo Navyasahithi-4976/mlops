@@ -1,0 +1,11 @@
+
+.git
+.github
+.ipynb_checkpoints
+*.ipynb
+*.csv
+mlflow
+mlflow.db
+mlruns
+anaconda_projects
+__pycache__
